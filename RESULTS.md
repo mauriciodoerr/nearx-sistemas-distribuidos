@@ -29,3 +29,21 @@ source .env && cast call $CONTRACT_ADDRESS \
   "tx-1778195218402" \
   --rpc-url $SEPOLIA_RPC_URL
 2
+
+source .env && cast call $CONTRACT_ADDRESS \
+  "records(string)(string,uint8,uint256,address)" \
+  "tx-1778194984413" \
+  --rpc-url $SEPOLIA_RPC_URL
+"tx-1778194984413"
+1
+1778194992 [1.778e9]
+0xd83B7036B0b16a6F74600f19C9C6C9B236DdaF78
+
+source .env && cast call $CONTRACT_ADDRESS \
+  "records(string)(string,uint8,uint256,address)" \
+  "tx-1778195218402" \
+  --rpc-url $SEPOLIA_RPC_URL
+"tx-1778195218402"
+2
+1778195220 [1.778e9]
+0xd83B7036B0b16a6F74600f19C9C6C9B236DdaF78
